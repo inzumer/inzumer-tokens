@@ -1,5 +1,12 @@
 # @inzumer/tokens
 
+## 1.4.0
+
+### Minor Changes
+
+- 87da2e7: The Tailwind preset adds grouped classes for the styles that repeat: `focus-ring`, `rounded-control`, `rounded-item`, `rounded-card`, `rounded-media`, `transition-control`, `transition-panel`, `inline-center`, `btn-fill--primary`, `panel` and its parts, and `pt-safe-*`, `pr-safe-*`, `pb-safe-*` and `pl-safe-*`. Without the preset, load them with `@plugin '@inzumer/tokens/tailwind/utilities'`. Set `--radius-control`, `--radius-item`, `--radius-card` or `--radius-media` to change the corners of a whole project.
+- 5589731: More grouped classes, each one changed from a single variable: `elevation-card`, `elevation-floating` and `elevation-overlay` (shadows), `control-height--sm`, `--md` and `--lg`, `touch-target`, `disabled-state`, `loading-state`, `transition-icon` and `layer-overlay`. `focus-ring` and `transition-control` read `--focus-ring-width`, `--focus-ring-offset` and `--duration-control`.
+
 ## 1.3.0
 
 ### Minor Changes
