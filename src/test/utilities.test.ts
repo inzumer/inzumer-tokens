@@ -25,7 +25,23 @@ const CLASSES = [
   'focus-ring--peer',
   'inline-center',
   'transition-control',
+  'transition-icon',
   'transition-panel',
+  'layer-overlay',
+  'elevation-card',
+  'elevation-floating',
+  'elevation-overlay',
+  'elevation-overlay--side',
+  'control-height--sm',
+  'control-height--md',
+  'control-height--lg',
+  'touch-target',
+  'touch-target--height',
+  'disabled-state',
+  'disabled-state--self',
+  'disabled-state--peer',
+  'loading-state',
+  'loading-state--spin',
   'panel',
   'panel__backdrop',
   'panel__title',
@@ -63,6 +79,9 @@ describe('utilities', () => {
     ['panel__title', 'text-sm'],
     ['panel__body', 'px-0'],
     ['transition-control', 'transition-none'],
+    ['transition-icon', 'transition-none'],
+    ['elevation-overlay', 'shadow-none'],
+    ['layer-overlay', 'z-10'],
     ['focus-ring', 'focus-visible:ring-4'],
     ['focus-ring', 'focus-visible:ring-offset-0'],
   ])('should place %s before %s, so the second one wins', async (grouped, single) => {
@@ -73,7 +92,20 @@ describe('utilities', () => {
     expect(position(single)).toBeGreaterThan(position(grouped));
   });
 
-  it('should let a project change every radius with one variable', async () => {
-    expect(await build(PRESET, ['rounded-control'])).toContain('var(--radius-control, 0.6rem)');
+  it.each([
+    ['rounded-control', '--radius-control, 0.6rem'],
+    ['rounded-card', '--radius-card, 1.2rem'],
+    ['focus-ring', '--focus-ring-width, 2px'],
+    ['focus-ring', '--focus-ring-offset, 2px'],
+    ['elevation-overlay', '--elevation-overlay, 0 10px 15px -3px rgb(0 0 0 / 0.1)'],
+    ['control-height--md', '--control-height-md, 4rem'],
+    ['touch-target', '--touch-target, 4.4rem'],
+    ['disabled-state', '--disabled-opacity, 0.5'],
+    ['transition-control', '--duration-control, 150ms'],
+    ['layer-overlay', '--layer-overlay, 50'],
+  ])('should let a project change %s with a variable', async (name, variable) => {
+    const css = (await build(PRESET, [name])).replaceAll(/,\s*/g, ', ');
+
+    expect(css).toContain(`var(${variable}`);
   });
 });
