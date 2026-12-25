@@ -43,13 +43,24 @@ import { InzumerProvider } from '@inzumer/tokens';
 The default palette meets WCAG AAA in light and dark: 7:1 for text and 3:1 for field borders and
 focus. `src/test/contrast.test.ts` fails if a change breaks it.
 
-| Export                          | Contents                                            |
-| ------------------------------- | --------------------------------------------------- |
-| `@inzumer/tokens`               | Base and semantic tokens, themes, `InzumerProvider` |
-| `@inzumer/tokens/tailwind`      | `DefaultPreset` (colors, fonts, spacing, radius)    |
-| `@inzumer/tokens/css/reset`     | Modern reset (`html { font-size: 62.5% }`)          |
-| `@inzumer/tokens/css/variables` | Semantic CSS variables for light and dark mode      |
-| `@inzumer/tokens/css/*`         | `typography` and `scrollbar` styles                 |
+| Export                               | Contents                                                             |
+| ------------------------------------ | -------------------------------------------------------------------- |
+| `@inzumer/tokens`                    | Base and semantic tokens, themes, `InzumerProvider`                  |
+| `@inzumer/tokens/tailwind`           | `DefaultPreset` (colors, fonts, spacing, radius and grouped classes) |
+| `@inzumer/tokens/tailwind/utilities` | Only the grouped classes, for `@plugin` in Tailwind 4                |
+| `@inzumer/tokens/css/reset`          | Modern reset (`html { font-size: 62.5% }`)                           |
+| `@inzumer/tokens/css/variables`      | Semantic CSS variables for light and dark mode                       |
+| `@inzumer/tokens/css/*`              | `typography` and `scrollbar` styles                                  |
+
+## Grouped classes
+
+The preset adds classes for the styles that repeat: `focus-ring`, `rounded-control`, `panel`,
+`panel__title`, `transition-control`, `pb-safe-4` and more. They are in
+[`src/tailwind/utilities.ts`](./src/tailwind/utilities.ts). Without the preset:
+
+```css
+@plugin '@inzumer/tokens/tailwind/utilities';
+```
 
 The full guide (layers, theming, overriding styles) is in the
 [ui-library Storybook docs](https://github.com/inzumer/inzumer-ui-library/tree/main/docs).
