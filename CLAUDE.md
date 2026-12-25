@@ -9,6 +9,9 @@ projects (Milimon, Zamuner).
   (`src/tokens/semantic`) and themes (`src/themes`). Components only use semantic CSS variables.
 - Renaming or removing a variable, preset key or export breaks consumers: prefer additive changes,
   and use a `major` changeset (with a migration note) when a break is unavoidable.
-- `pnpm check` runs typecheck, lint, format check and build; `pnpm format` formats.
+- Colors are AAA in light and dark: text 7:1, field borders and focus 3:1 (`src/test/contrast.test.ts`).
+  Change `src/css/variables.css` and `src/tokens/semantic` together.
+- No comments or JSDoc.
+- `pnpm check` runs typecheck, lint, format check, tests and build; `pnpm format` formats.
 - Conventional Commits for commits and PR titles; work on branches and open PRs to `main`.
 - Every published change needs a changeset. Never commit or push unless asked.

@@ -1,5 +1,3 @@
-/* @inzumer/tokens — thin themed scrollbars, with graceful fallback. */
-
 @supports (scrollbar-width: thin) {
   * {
     scrollbar-width: thin;

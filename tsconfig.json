@@ -3,6 +3,9 @@
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src",
+    "types": ["node"],
+    "sourceMap": false,
+    "declarationMap": false,
     "paths": {
       "@/*": ["./src/*"],
       "@themes/*": ["./src/themes/*"],

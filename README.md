@@ -40,6 +40,9 @@ With Tailwind 4, load that config from your CSS:
 import { InzumerProvider } from '@inzumer/tokens';
 ```
 
+The default palette meets WCAG AAA in light and dark: 7:1 for text and 3:1 for field borders and
+focus. `src/test/contrast.test.ts` fails if a change breaks it.
+
 | Export                          | Contents                                            |
 | ------------------------------- | --------------------------------------------------- |
 | `@inzumer/tokens`               | Base and semantic tokens, themes, `InzumerProvider` |
@@ -55,7 +58,7 @@ The full guide (layers, theming, overriding styles) is in the
 
 ```sh
 pnpm install
-pnpm check   # typecheck, lint, format check and build
+pnpm check   # typecheck, lint, format, contrast tests and build
 ```
 
 To try a change in `inzumer-ui-library` before publishing, link it from there:
@@ -64,4 +67,4 @@ To try a change in `inzumer-ui-library` before publishing, link it from there:
 ## Releases
 
 Add a changeset with `pnpm changeset` for every change that should be published. Merging to `main`
-opens the "Version Packages" PR; merging that PR publishes to npm (needs the `NPM_TOKEN` secret).
+opens the "Version Packages" PR; merging that PR publishes to npm with npm trusted publishing.
