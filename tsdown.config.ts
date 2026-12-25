@@ -1,17 +1,15 @@
-import { defineConfig } from 'tsup';
+import { defineConfig } from 'tsdown';
 
 export default defineConfig({
   entry: {
     index: 'src/index.ts',
     'tailwind/preset': 'src/tailwind/preset.ts',
   },
-  format: ['esm'],
+  format: 'esm',
   target: 'es2022',
+  platform: 'neutral',
   dts: true,
-  sourcemap: true,
+  sourcemap: false,
   clean: true,
-  treeshake: true,
-  splitting: false,
-  outDir: 'dist',
-  external: ['react', 'react-dom'],
+  copy: [{ from: 'src/css', to: 'dist' }],
 });

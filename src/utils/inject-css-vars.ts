@@ -17,7 +17,6 @@ export const buildCssVars = (colors: BaseColors): FlatRecord => flattenColors(co
 
 const BUTTON_VARIANTS = ['primary', 'secondary', 'ghost', 'destructive'] as const;
 
-/** Only the overridden semantic keys, so inline vars never pin light values over dark mode. */
 export const buildSemanticCssVars = (semantic?: DeepPartial<SemanticTokens>): FlatRecord => {
   if (!semantic) {
     return {};

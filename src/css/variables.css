@@ -1,7 +1,4 @@
-/* @inzumer/tokens — CSS variables as raw RGB channels (for alpha: rgb(var(--x) / 0.5)). */
-
 :root {
-  /* Primary */
   --color-primary-50: 239 246 255;
   --color-primary-100: 219 234 254;
   --color-primary-200: 191 219 254;
@@ -14,7 +11,6 @@
   --color-primary-900: 30 58 138;
   --color-primary-950: 23 37 84;
 
-  /* Neutral */
   --color-neutral-50: 249 250 251;
   --color-neutral-100: 243 244 246;
   --color-neutral-200: 229 231 235;
@@ -27,7 +23,6 @@
   --color-neutral-900: 17 24 39;
   --color-neutral-950: 3 7 18;
 
-  /* Danger */
   --color-danger-100: 254 226 226;
   --color-danger-200: 254 202 202;
   --color-danger-300: 252 165 165;
@@ -37,8 +32,8 @@
   --color-danger-700: 185 28 28;
   --color-danger-800: 153 27 27;
   --color-danger-900: 127 29 29;
+  --color-danger-950: 69 10 10;
 
-  /* Success */
   --color-success-100: 220 252 231;
   --color-success-200: 187 247 208;
   --color-success-300: 134 239 172;
@@ -49,7 +44,6 @@
   --color-success-800: 22 101 52;
   --color-success-900: 20 83 45;
 
-  /* Warning */
   --color-warning-100: 254 243 199;
   --color-warning-200: 253 230 138;
   --color-warning-300: 252 211 77;
@@ -60,7 +54,6 @@
   --color-warning-800: 146 64 14;
   --color-warning-900: 120 53 15;
 
-  /* Info */
   --color-info-100: 224 242 254;
   --color-info-200: 186 230 253;
   --color-info-300: 125 211 252;
@@ -71,7 +64,6 @@
   --color-info-800: 7 89 133;
   --color-info-900: 12 74 110;
 
-  /* Semantic — Light (default) */
   --surface-primary: rgb(var(--color-neutral-50));
   --surface-secondary: rgb(var(--color-neutral-100));
   --surface-tertiary: rgb(var(--color-neutral-200));
@@ -79,23 +71,22 @@
   --surface-overlay: rgba(0 0 0 / 0.5);
 
   --text-primary: rgb(var(--color-neutral-900));
-  --text-secondary: rgb(var(--color-neutral-600));
-  --text-tertiary: rgb(var(--color-neutral-400));
+  --text-secondary: rgb(var(--color-neutral-700));
+  --text-tertiary: rgb(var(--color-neutral-700));
   --text-disabled: rgb(var(--color-neutral-300));
   --text-inverse: rgb(var(--color-neutral-50));
-  --text-link: rgb(var(--color-primary-600));
-  --text-link-hover: rgb(var(--color-primary-700));
+  --text-link: rgb(var(--color-primary-800));
+  --text-link-hover: rgb(var(--color-primary-900));
 
   --border-default: rgb(var(--color-neutral-200));
   --border-muted: rgb(var(--color-neutral-100));
   --border-strong: rgb(var(--color-neutral-400));
   --border-focus: rgb(var(--color-primary-500));
-  --border-error: rgb(var(--color-danger-500));
+  --border-error: rgb(var(--color-danger-800));
 
-  /* Button semantic vars */
-  --btn-primary-bg: rgb(var(--color-primary-600));
-  --btn-primary-bg-hover: rgb(var(--color-primary-700));
-  --btn-primary-bg-active: rgb(var(--color-primary-800));
+  --btn-primary-bg: rgb(var(--color-primary-800));
+  --btn-primary-bg-hover: rgb(var(--color-primary-900));
+  --btn-primary-bg-active: rgb(var(--color-primary-950));
   --btn-primary-text: rgb(var(--color-neutral-50));
   --btn-primary-border: transparent;
 
@@ -111,19 +102,18 @@
   --btn-ghost-text: rgb(var(--color-neutral-700));
   --btn-ghost-border: transparent;
 
-  --btn-destructive-bg: rgb(var(--color-danger-600));
-  --btn-destructive-bg-hover: rgb(var(--color-danger-700));
-  --btn-destructive-bg-active: rgb(var(--color-danger-800));
+  --btn-destructive-bg: rgb(var(--color-danger-800));
+  --btn-destructive-bg-hover: rgb(var(--color-danger-900));
+  --btn-destructive-bg-active: rgb(var(--color-danger-950));
   --btn-destructive-text: rgb(var(--color-neutral-50));
   --btn-destructive-border: transparent;
 
-  /* Input semantic vars */
   --input-bg: rgb(var(--color-neutral-50));
-  --input-border: rgb(var(--color-neutral-300));
+  --input-border: rgb(var(--color-neutral-500));
   --input-border-focus: rgb(var(--color-primary-500));
-  --input-border-error: rgb(var(--color-danger-500));
+  --input-border-error: rgb(var(--color-danger-800));
   --input-text: rgb(var(--color-neutral-900));
-  --input-placeholder: rgb(var(--color-neutral-400));
+  --input-placeholder: rgb(var(--color-neutral-700));
 }
 
 [data-color-scheme='dark'] {
@@ -135,22 +125,21 @@
 
   --text-primary: rgb(var(--color-neutral-50));
   --text-secondary: rgb(var(--color-neutral-300));
-  --text-tertiary: rgb(var(--color-neutral-500));
+  --text-tertiary: rgb(var(--color-neutral-300));
   --text-disabled: rgb(var(--color-neutral-600));
   --text-inverse: rgb(var(--color-neutral-900));
-  --text-link: rgb(var(--color-primary-400));
-  --text-link-hover: rgb(var(--color-primary-300));
+  --text-link: rgb(var(--color-primary-300));
+  --text-link-hover: rgb(var(--color-primary-200));
 
   --border-default: rgb(var(--color-neutral-700));
   --border-muted: rgb(var(--color-neutral-800));
   --border-strong: rgb(var(--color-neutral-500));
   --border-focus: rgb(var(--color-primary-400));
-  --border-error: rgb(var(--color-danger-400));
+  --border-error: rgb(var(--color-danger-300));
 
-  /* Button semantic vars — dark */
-  --btn-primary-bg: rgb(var(--color-primary-500));
-  --btn-primary-bg-hover: rgb(var(--color-primary-400));
-  --btn-primary-bg-active: rgb(var(--color-primary-300));
+  --btn-primary-bg: rgb(var(--color-primary-400));
+  --btn-primary-bg-hover: rgb(var(--color-primary-300));
+  --btn-primary-bg-active: rgb(var(--color-primary-200));
   --btn-primary-text: rgb(var(--color-neutral-950));
 
   --btn-secondary-bg: rgb(var(--color-neutral-800));
@@ -161,18 +150,17 @@
 
   --btn-ghost-bg-hover: rgb(var(--color-neutral-800));
   --btn-ghost-bg-active: rgb(var(--color-neutral-700));
-  --btn-ghost-text: rgb(var(--color-neutral-300));
+  --btn-ghost-text: rgb(var(--color-neutral-100));
 
-  --btn-destructive-bg: rgb(var(--color-danger-500));
-  --btn-destructive-bg-hover: rgb(var(--color-danger-400));
-  --btn-destructive-bg-active: rgb(var(--color-danger-300));
+  --btn-destructive-bg: rgb(var(--color-danger-300));
+  --btn-destructive-bg-hover: rgb(var(--color-danger-200));
+  --btn-destructive-bg-active: rgb(var(--color-danger-100));
   --btn-destructive-text: rgb(var(--color-neutral-950));
 
-  /* Input semantic vars — dark */
   --input-bg: rgb(var(--color-neutral-900));
-  --input-border: rgb(var(--color-neutral-700));
+  --input-border: rgb(var(--color-neutral-500));
   --input-border-focus: rgb(var(--color-primary-400));
-  --input-border-error: rgb(var(--color-danger-400));
+  --input-border-error: rgb(var(--color-danger-300));
   --input-text: rgb(var(--color-neutral-50));
-  --input-placeholder: rgb(var(--color-neutral-500));
+  --input-placeholder: rgb(var(--color-neutral-300));
 }
