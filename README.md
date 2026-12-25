@@ -55,8 +55,9 @@ focus. `src/test/contrast.test.ts` fails if a change breaks it.
 ## Grouped classes
 
 The preset adds classes for the styles that repeat: `focus-ring`, `rounded-control`, `panel`,
-`panel__title`, `transition-control`, `pb-safe-4` and more. They are in
-[`src/tailwind/utilities.ts`](./src/tailwind/utilities.ts). Without the preset:
+`panel__title`, `elevation-card`, `touch-target`, `disabled-state` and more. Most read a variable, so
+one line changes the whole project: `--radius-control`, `--elevation-overlay`, `--control-height-md`.
+They are in [`src/tailwind/utilities.ts`](./src/tailwind/utilities.ts). Without the preset:
 
 ```css
 @plugin '@inzumer/tokens/tailwind/utilities';
