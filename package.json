@@ -43,6 +43,11 @@
       "import": "./dist/tailwind/preset.js",
       "default": "./dist/tailwind/preset.js"
     },
+    "./tailwind/utilities": {
+      "types": "./dist/tailwind/utilities.d.ts",
+      "import": "./dist/tailwind/utilities.js",
+      "default": "./dist/tailwind/utilities.js"
+    },
     "./css/reset": "./dist/css/reset.css",
     "./css/variables": "./dist/css/variables.css",
     "./css/typography": "./dist/css/typography.css",

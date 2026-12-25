@@ -6,6 +6,7 @@ import { baseColors } from '../tokens/base/colors.js';
 import { baseRadius } from '../tokens/base/radius.js';
 import { baseSpacing } from '../tokens/base/spacing.js';
 import { baseTypography } from '../tokens/base/typography.js';
+import { utilities } from './utilities.js';
 
 type ColorScale = Record<string, string>;
 type ColorMap = Record<string, ColorScale | string>;
@@ -68,7 +69,7 @@ const DefaultPreset: Config = {
       borderRadius: baseRadius,
     },
   },
-  plugins: [],
+  plugins: [utilities],
 };
 
 export { DefaultPreset };
